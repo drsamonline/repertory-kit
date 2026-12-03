@@ -1,5 +1,11 @@
 # repertory-kit
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="repertory-kit — The homeopathic repertorisation core: rubric grading and grade-weighted remedy scoring." width="100%">
+</p>
+<!-- visual:end -->
+
 [![live](https://img.shields.io/badge/live-online-22c55e)](https://drsamonline.github.io/repertory-kit/)
 [![test](https://github.com/drsamonline/repertory-kit/actions/workflows/test.yml/badge.svg)](https://github.com/drsamonline/repertory-kit/actions/workflows/test.yml)
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
